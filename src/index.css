@@ -1,0 +1,33 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --storm-dark: #050508;
+  --storm-darker: #020204;
+  --storm-mid: #0a0e1a;
+  --storm-blue: #0d1525;
+  --electric-blue: #00d4ff;
+  --electric-cyan: #7df9ff;
+  --neon-white: #e8f8ff;
+  --lightning-glow: rgba(0, 212, 255, 0.6);
+  --lightning-bright: rgba(125, 249, 255, 0.9);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: var(--storm-dark);
+  color: var(--neon-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
