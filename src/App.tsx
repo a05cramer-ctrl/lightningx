@@ -56,7 +56,7 @@ function App() {
             <span className="btn__glow" />
             Enter the Storm
           </a>
-          <a href="#" className="btn btn--secondary">
+          <a href="https://x.com/LightningX_Real" target="_blank" rel="noopener noreferrer" className="btn btn--secondary">
             <span className="btn__glow" />
             Twitter
           </a>
@@ -135,7 +135,7 @@ function App() {
         </h2>
         <p className="community__lead">Connect with thousands of holders. Ride the lightning together.</p>
         <div className="community__links">
-          <a href="#" className="community-link">
+          <a href="https://x.com/LightningX_Real" target="_blank" rel="noopener noreferrer" className="community-link">
             <span className="community-link__icon">𝕏</span>
             Twitter / X
           </a>
