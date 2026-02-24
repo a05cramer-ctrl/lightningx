@@ -48,7 +48,7 @@ function App() {
         <p className="hero__tagline">Unleash the Voltage</p>
         <p className="hero__subtagline">Strike the Chain. Electrify the Future.</p>
         <div className="hero__cta">
-          <a href="#" className="btn btn--primary">
+          <a href="https://jup.ag/swap/SOL-6CPapnggUbTZxi5GEVPzb48k2xwtmi1vWyFoSdXFpump" target="_blank" rel="noopener noreferrer" className="btn btn--primary">
             <span className="btn__glow" />
             Buy $LTX
           </a>
@@ -60,7 +60,7 @@ function App() {
             <span className="btn__glow" />
             Twitter
           </a>
-          <a href="#" className="btn btn--secondary">
+          <a href="https://dexscreener.com/solana/6CPapnggUbTZxi5GEVPzb48k2xwtmi1vWyFoSdXFpump" target="_blank" rel="noopener noreferrer" className="btn btn--secondary">
             <span className="btn__glow" />
             Chart
           </a>
